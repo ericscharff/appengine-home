@@ -24,7 +24,7 @@ def calc_main():
 @app.route("/homeapp")
 @app.route("/homeapp/")
 def homeapp_main():
-    current_date = 'Yo' + (datetime.now(timezone.utc) + timedelta(hours=-6)).isoformat()
+    current_date = (datetime.now(timezone.utc) + timedelta(hours=-6)).isoformat()
     return render_template("homeapp/index.html", current_date=current_date)
 
 
