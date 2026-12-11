@@ -22,7 +22,7 @@ def client(app):
 
 def test_main(client):
     response = client.get("/")
-    assert b"Starting Page" in response.data
+    assert b"Initial Page" in response.data
 
 
 def test_calc_main(client):
